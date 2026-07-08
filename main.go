@@ -17,7 +17,29 @@ func fizzbuzz(n int){
 	}
 }
 
+func selector(){
+	roles := make(map[string]string)
+	roles["Alice"]   = "Admin"
+	roles["Bob"]     = "DevOps Engineer"
+	roles["SecBot"]  = "Incident Responder"
+    roles["Guest"]   = "ReadOnly"
+    roles["Malory"]  = "Threat Hunter"
+    roles["Sam"]     = "Compliance Auditor"
+	var name string
+	fmt.Println("Enter a name:")
+	fmt.Scan(&name)
+	_,ok := roles[name]
+	if ok {
+		fmt.Println(roles[name])
+	}else{
+		fmt.Println("This name doesn't exist")
+	}
 
+	
+
+
+
+}
 
 
 
@@ -28,6 +50,8 @@ func main(){
 	var n int
 	fmt.Scanln(&n)
 	fizzbuzz(n)
+	selector()
+	
 
 }
 
