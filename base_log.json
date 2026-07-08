@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-07-08T15:04:05Z",
+  "event": "Failed SSH login attempt",
+  "severity": "HIGH",
+  "ip": "192.168.1.42"
+}
