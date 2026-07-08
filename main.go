@@ -33,9 +33,9 @@ func selector(){
 	var name string
 	fmt.Println("Enter a name:")
 	fmt.Scan(&name)
-	_,ok := roles[name]
+	role,ok := roles[name]
 	if ok {
-		fmt.Println(roles[name])
+		fmt.Println(role)
 	}else{
 		fmt.Println("This name doesn't exist")}
 
@@ -54,7 +54,7 @@ type Logs struct{
 		Timestamp string `json:"timestamp"`
 		Event string `json:"event"`
 		Severity string `json:"severity"`
-		Ip string `json:"ip"`
+		IP string `json:"ip"`
 
 	}
 
@@ -93,7 +93,10 @@ func main(){
 	fizzbuzz(n)
 	selector()
 	weather([]float64{21.5, 23.0, 19.8, 25.4, 22.1})
-	log()
+	err:= log()
+	if err !=nil{
+		fmt.Println("error")
+	}
 	sleep()
 
 	
